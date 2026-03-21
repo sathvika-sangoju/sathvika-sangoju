@@ -1,24 +1,33 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+# Sathvika Sangoju
+
+- GitHub Username: [sathvika-sangoju](https://github.com/sathvika-sangoju)
+- Public Repositories: 7
+- Private Repositories (owned): 5
+- Followers / Following: 0 / 0
+- Account Created: 2023-05-14
 
 ## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+👋 Hey, I'm Sathvika! I'm a Computer Science student at the University of Maryland, College Park and an MLH student hacker. I love building web apps, data science projects, and mobile experiences while learning new technologies through classes and hackathons.
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+- 🎓 Education: B.S. Computer Science, University of Maryland College Park (in progress)
+- 🧑‍💻 Current Role: Student, MLH programs and university courses
+- 💡 Interests: Web development, data science & ML, hackathons, and developer communities
 
 ## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- ✈️ **TravelBuddiesFinalProjectCMSC** — A web app project built for a CMSC course that helps connect or organize travel buddies and trips. (EJS) — [github.com/sathvika-sangoju/TravelBuddiesFinalProjectCMSC](https://github.com/sathvika-sangoju/TravelBuddiesFinalProjectCMSC)
+- 📊 **CMSC320-Final-Project** — Course final project exploring data analysis and visualization concepts using web technologies. (HTML) — [github.com/sathvika-sangoju/CMSC320-Final-Project](https://github.com/sathvika-sangoju/CMSC320-Final-Project)
+- 📁 **AWCDataScienceWorkshop** — Datasets and materials used for an AWC Data Science Workshop, working with real Kaggle data. — [github.com/sathvika-sangoju/AWCDataScienceWorkshop](https://github.com/sathvika-sangoju/AWCDataScienceWorkshop)
+- 📦 **Share-Box** — An iOS app project experimenting with Swift and sharing functionality. (Swift) — [github.com/sathvika-sangoju/Share-Box](https://github.com/sathvika-sangoju/Share-Box)
+
+## Hackathons & Programs
+- 🎉 MLH student hacker, participating in MLH events and hackathons to learn, experiment, and collaborate with other students.
+- 📚 Cornell Machine Learning Foundations coursework, building a portfolio of Jupyter notebooks and ML experiments.
+- 📈 AWC Data Science Workshop participant, working hands-on with Kaggle datasets.
 
 ## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+- 🧰 Languages & Tools: Python, JavaScript/TypeScript, HTML/CSS, Swift, Jupyter Notebooks
+- 🔭 Focus Areas: Web applications, data science & machine learning, workshop & hackathon projects
+- ❤️ Outside of code: Exploring new technologies, attending hackathons, and contributing to student tech communities
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
